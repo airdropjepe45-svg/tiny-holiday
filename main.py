@@ -1,6 +1,6 @@
 from pathlib import Path
 
-ENTRY = "Sink Regatta Day: fold a receipt boat, sail it in the sink, cheer when it sinks—some voyages count because they left."
+ENTRY = "Bubble Biography Day: blow one soap bubble, name it, watch its whole shimmering life, and give the pop a standing ovation."
 
 
 def main() -> None:
